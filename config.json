@@ -1,0 +1,34 @@
+{
+  "serverName": "VANILLA LEGACY",
+  "season": "1",
+  "since": "2026-12-04",
+  "admDir": "profiles",
+  "dataDir": "profiles/VANILLA_LEGACY",
+  "outDir": "out",
+  "webhookAvatarUrl": "",
+  "sftp": {
+    "host": "node11.pterohost.com",
+    "port": 2022,
+    "username": "mvxtjdz6.8d9eab94",
+    "passwordEnv": "DAYZ_SFTP_PASSWORD",
+    "timeoutSeconds": 8
+  },
+  "webhooks": {
+    "playtime": "https://discordapp.com/api/webhooks/1578429134298943616/nE0qevZZ0XMzLFmRQr0ItIxO2YiBg8pbfs14KrQsH-OuMOZ74ykcFBfABdwFldTxSVIN",
+    "kills": "https://discordapp.com/api/webhooks/1578429219468345485/I-PoqyVgilUI-CRxl7DLJRfJ1EAMjrRMgb6tCiNMC_-1sdzEGVo4U-91OtbOV2owGJ4n",
+    "distance": "https://discordapp.com/api/webhooks/1578429348850040953/csjDmbHXZLyrh6U8Vz2h-fBeX7diAbXi6a_9nlLmPjMQHhhK4VCW1qqebiVUxXWHJ9Dm"
+  },
+  "bot": {
+    "tokenEnv": "LEADERBOARD_BOT_TOKEN",
+    "autoWatch": true,
+    "adminUserIds": [
+      1060325687115907082,
+      1354782483731710055,
+      1295260298051059712
+    ],
+    "adminRoleIds": []
+  },
+  "pollSeconds": 60,
+  "settleSeconds": 90,
+  "periodicMinutes": 240
+}

@@ -1,0 +1,40 @@
+{
+  "season": "1",
+  "updated": "2026-12-04T18:00:00+03:00",
+  "playtime": [
+    {"id": "1", "name": "VOLK", "seconds": 656100},
+    {"id": "2", "name": "KAMEN", "seconds": 556800},
+    {"id": "3", "name": "MEDVED", "seconds": 507900},
+    {"id": "4", "name": "SOKOL", "seconds": 462600},
+    {"id": "5", "name": "LIS", "seconds": 422400},
+    {"id": "6", "name": "BURAN", "seconds": 377700},
+    {"id": "7", "name": "ZARYA", "seconds": 353400},
+    {"id": "8", "name": "TEMP", "seconds": 330300},
+    {"id": "9", "name": "VETER", "seconds": 303600},
+    {"id": "10", "name": "CHACKNAGGETS", "seconds": 273900}
+  ],
+  "kills": [
+    {"id": "1", "name": "VOLK", "kills": 100},
+    {"id": "2", "name": "KAMEN", "kills": 54},
+    {"id": "3", "name": "MEDVED", "kills": 50},
+    {"id": "4", "name": "SOKOL", "kills": 45},
+    {"id": "5", "name": "LIS", "kills": 37},
+    {"id": "6", "name": "BURAN", "kills": 36},
+    {"id": "7", "name": "ZARYA", "kills": 35},
+    {"id": "8", "name": "TEMP", "kills": 35},
+    {"id": "9", "name": "VETER", "kills": 35},
+    {"id": "10", "name": "CHACKNAGGETS", "kills": 34}
+  ],
+  "distance": [
+    {"id": "1", "name": "VOLK", "meters": 612},
+    {"id": "2", "name": "KAMEN", "meters": 548},
+    {"id": "3", "name": "MEDVED", "meters": 501},
+    {"id": "4", "name": "SOKOL", "meters": 476},
+    {"id": "5", "name": "LIS", "meters": 455},
+    {"id": "6", "name": "BURAN", "meters": 431},
+    {"id": "7", "name": "ZARYA", "meters": 410},
+    {"id": "8", "name": "TEMP", "meters": 398},
+    {"id": "9", "name": "VETER", "meters": 375},
+    {"id": "10", "name": "CHACKNAGGETS", "meters": 361}
+  ]
+}
